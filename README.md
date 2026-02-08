@@ -20,4 +20,4 @@ Chaque état est divisé en deux fonctions distinctes :
 
 onIdentify : Cette fonction regarde l'écran et retourne un booléen (Vrai ou Faux). Son unique but est de répondre à la question : "Est-ce que je suis dans cette situation ?" (ex: "Est-ce que l'interface de combat est affichée ?").
 
-onExecute : Cette fonction n'est lancée que si onIdentify a répondu "Vrai". Elle exécute l'action automatique associée (ex: appuyer sur '1' pour attaquer ou déplacer le personnage).
+onExecute : Cet  `222ww2              te fonction n'est lancée que si onIdentify a répondu "Vrai". Elle exécute l'action automatique associée (ex: appuyer sur '1' pour attaquer ou déplacer le personnage).
